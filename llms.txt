@@ -1,0 +1,14 @@
+# 買來的？長出來的？
+
+> 拆解靠併購長大的公司：怎麼買、怎麼變好、怎麼失敗、怎麼看懂。每篇附資料來源。
+
+- [環球晶併購失敗：14 個月卡在哪一關？](https://bought-or-grown.github.io/globalwafers-siltronic.html)：卡在德國政府。2022 年 1 月 31 日期限到了還沒核准，交易就自動失效。
+- [國巨併購歷史：30 年買了誰、各補哪一塊？](https://bought-or-grown.github.io/yageo-history.html)：國巨 30 年來一路買：電阻、電容、電感，再到感測器，每次補一塊自己沒有的。
+- [保瑞併購：買藥廠為什麼能連訂單一起買？](https://bought-or-grown.github.io/bora-acquisition.html)：因為它談的不只是廠房。保瑞買下 GSK 加拿大廠時，同時簽了五年保證代工合約。
+- [文曄併購 Future：第四名怎麼買成第一名？](https://bought-or-grown.github.io/wt-future.html)：它買的是客戶和地區。文曄主要做亞洲，Future 主要做歐美，兩家重疊少。
+- [技術承繼機構 NGTG：看了 2,881 件，為什麼只買 20 家？](https://bought-or-grown.github.io/ngtg-2881.html)：因為它只買本來就賺錢的工廠，不做起死回生。
+- [PMI 併購後整合：買下工廠，前半年先做什麼？](https://bought-or-grown.github.io/pmi-first-half-year.html)：先聽，再做小改善。日本 NGTG 買下工廠後，前半年先跟每位員工面談，再做馬上有感的改變。
+- [丹納赫集團介紹：買進公司後怎麼改善？](https://bought-or-grown.github.io/danaher-dbs.html)：靠一套叫 DBS 的改善制度。每買一家，就用同一套方法找浪費、訂標準、追進度。
+- [佳世達併購策略：買了 200 多家，為什麼放慢？](https://bought-or-grown.github.io/qisda-strategy.html)：因為買進來只是開始。董事長陳其宏說，現在要把力氣放在整頓旗下公司、交出成績。
+- [併購失敗案例：Valeant、Thrasio 錯在哪？](https://bought-or-grown.github.io/roll-up-failures.html)：一個越買越貴，一個靠漲價和借錢。兩家都是買得比管得快。
+- [有機成長意思：6 家公司，誰是自己長大的？](https://bought-or-grown.github.io/organic-growth.html)：有機成長，就是不靠買別人，自己多賣出來的成長。

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800"><rect width="800" height="800" fill="#ff5a45"/><rect x="575" y="60" width="80" height="260" fill="#f0c050"/><path d="M130 720V300L300 170V300L470 170V300L670 170V720Z" fill="#f0c050"/>
+<circle cx="285" cy="345" r="58" fill="#fff"/><circle cx="515" cy="345" r="58" fill="#fff"/><circle cx="300" cy="368" r="30" fill="#16110a"/><circle cx="500" cy="368" r="30" fill="#16110a"/>
+<path d="M190 440H610V600Q610 690 520 690H280Q190 690 190 600Z" fill="#16110a"/>
+<path d="M200 440l42 62 42-62zM284 440l42 62 42-62zM432 440l42 62 42-62zM516 440l42 62 42-62z" fill="#fff"/><path transform="translate(400 622) scale(1.75)" d="M-50 40V-10L-18-36V-10L14-36V-10L50-36V40Z" fill="#ff5a45"/></svg>

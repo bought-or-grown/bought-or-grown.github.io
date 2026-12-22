@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><title>買來的？長出來的？</title><link rel="canonical" href="https://bought-or-grown.github.io/"><meta property="og:title" content="買來的？長出來的？"><meta property="og:description" content="有些公司靠買公司長大。按一下，看看有多少是自己長的，再一集一集看它們怎麼買、怎麼變好、怎麼失敗。"><meta property="og:url" content="https://bought-or-grown.github.io/"><meta property="og:image" content="https://bought-or-grown.github.io/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.svg" type="image/svg+xml"><meta name="description" content="有些公司靠買公司長大。按一下，看看有多少是自己長的，再一集一集看它們怎麼買、怎麼變好、怎麼失敗。">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="base.css">
+<style>
+body{background:#050403;height:100dvh}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.nogl{background:radial-gradient(circle at 70% 50%,#ffe3a0 0,#c58b22 14%,#3a2a0c 26%,#050403 42%)}
+.ui{position:fixed;inset:0;pointer-events:none;padding:clamp(12px,2.6vh,30px) clamp(16px,3vw,54px);display:flex;flex-direction:column;justify-content:space-between}
+.ui::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#050403f2 0,#050403c4 16%,transparent 42%),linear-gradient(90deg,#050403c9 0,transparent 42%)}
+.ui a,.ui button{pointer-events:auto}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+h1{font-weight:900;font-size:clamp(38px,min(8.4vw,17vh),168px);line-height:1.02;letter-spacing:-.03em;text-shadow:0 0 40px #000}
+.all{border:1px solid #ffffff55;border-radius:99px;padding:9px 18px;font-weight:700;font-size:15px;white-space:nowrap;background:#0008}
+.num{text-shadow:0 0 24px #000,0 0 6px #000}
+.num small{display:block;font-size:clamp(14px,2.2vh,20px);color:var(--ink)}
+.num b{display:block;font:900 clamp(52px,min(10vw,21vh),200px)/.95 Inter;letter-spacing:-.05em;color:var(--hi);font-variant-numeric:tabular-nums}
+.num span{display:block;font-weight:900;font-size:clamp(17px,min(2.5vw,4.6vh),44px);line-height:1.2;min-height:1.2em;margin:.35em 0 .2em}
+.sp .num b{color:var(--g)}
+#go{margin-top:clamp(6px,1.6vh,18px);font-size:clamp(17px,2.6vh,25px);padding:clamp(9px,1.7vh,17px) clamp(26px,3vw,48px);box-shadow:0 0 50px #e9bd5b88}
+.bot{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 30px}
+.co{display:flex;gap:7px;flex-wrap:wrap}.co button{min-height:40px;border-radius:99px;border:1px solid #ffffff3d;background:#000a;padding:6px 14px;font-weight:700;font-size:clamp(13px,1.9vh,16px)}
+.co button[aria-pressed=true]{background:var(--ink);color:#111}
+.td{display:grid;gap:3px;text-align:right;font-size:clamp(13px,2vh,17px);max-width:44vw}.td a{font-weight:700;text-shadow:0 0 10px #000}.td a:hover{color:var(--hi)}.td em{font-style:normal;color:var(--g);margin-right:8px}
+#ep{display:inline-block;visibility:hidden;font-weight:900;font-size:clamp(16px,2.6vh,24px);color:#16120a;background:#fff;border-radius:99px;padding:clamp(7px,1.3vh,13px) 24px}.sp #ep{visibility:visible}#ep,#go{text-shadow:none}
+.fs{display:block;text-align:right;border-right:5px solid var(--g);padding:2px 14px 2px 0;text-shadow:0 0 12px #000}.fs small{display:block;color:var(--g);font-weight:700;font-size:14px}.fs b{font-weight:900;font-size:clamp(16px,2.9vh,28px);line-height:1.25}
+@media(orientation:portrait){#ep{grid-column:1/-1;text-align:center;font-size:16px;padding:9px}.fs{text-align:left;border-right:0;border-left:5px solid var(--g);padding:0 0 0 12px}.fs small{display:inline;margin-right:8px}.fs b{font-size:15px}}
+@media(orientation:landscape) and (max-height:500px){#ep{font-size:13px;padding:5px 14px}.fs small{display:none}
+.fs b{font-size:14px}}@media(orientation:landscape) and (max-height:500px) and (max-width:800px){.fs{display:none}}
+@media(orientation:portrait){.ui::before{background:linear-gradient(0deg,#050403 0,#050403d9 30%,#05040399 40%,transparent 52%),linear-gradient(180deg,#050403b0,transparent 34%)}h1{font-size:clamp(44px,16.2vw,120px)}.bot{flex-direction:column;align-items:stretch}.num{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 10px}.num small,.num span{grid-column:1/-1}.num b{font-size:clamp(50px,17vw,120px)}#go{margin:0}.co{display:grid;grid-template-columns:repeat(3,1fr)}.co button{padding:6px 2px;font-size:13px}.td{max-width:none;text-align:left;font-size:13.5px}.td a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top{position:relative}.all{position:absolute;right:0;top:0;font-size:13px;padding:7px 12px}h1{padding-top:36px}.low{display:grid;gap:9px}}
+@media(orientation:landscape) and (max-height:500px){h1{font-size:15vh}.num b{font-size:18vh}.num span{font-size:15px;margin:2px 0}#go{padding:6px 24px;font-size:16px}.co button{min-height:32px;padding:3px 11px;font-size:12.5px}.td{font-size:12.5px;max-width:36vw}.td a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+</style></head><body><canvas id="c" aria-label="由公司堆成的星球，可以拖著轉"></canvas>
+<div class="ui"><div class="top"><h1>買來的？<br>長出來的？</h1><a class="all" href="track.html#all">全部案例</a></div>
+<div class="low"><div class="num"><small id="nm"></small><b id="big">0%</b><button class="go" id="go">拆開看</button><span id="say" aria-live="polite"></span><a id="ep" href="organic-growth.html">為什麼？看這集 →</a></div>
+<div class="bot"><div class="co" id="co"></div><a class="fs" href="globalwafers-siltronic.html"><small>先看這集</small><b>沒買成，還要付 5,000 萬歐元</b></a></div></div></div>
+<script src="three.min.js"></script><script src="data.js"></script><script>{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let k=0,split=0,want=0,born=performance.now(),auto=!still;
+$('co').innerHTML=GR.map((r,i)=>`<button data-i="${i}">${r.c}</button>`).join('');
+
+const share=r=>r.o==null?null:r.o/r.g;let nid=0;const count=(a,b)=>{const id=++nid,t0=performance.now(),d=still?1:900,f=n=>Number.isInteger(b)?Math.round(n):n.toFixed(1);const go=t=>{if(id!=nid)return;const p=Math.min(1,(t-t0)/d),e=1-(1-p)**3;$('big').textContent='+'+f(a+(b-a)*e)+'%';if(p<1)requestAnimationFrame(go)};requestAnimationFrame(go)};
+const text=()=>{const r=GR[k];document.body.classList.toggle('sp',!!want);$('nm').textContent=`${r.c}（${r.d}）${r.p}營收成長`;$('ep').href=r.ep+'.html';$('go').textContent=want?'合回去':'拆開看';
+ if(!want){count(0,r.g);$('say').textContent=''}else if(r.o==null){nid++;$('big').textContent='？';$('say').textContent='自己長多少，公司沒公開'}else{count(r.g,r.o);$('say').textContent=share(r)>.5?'一半以上是自己長的':'自己長的，只有這麼多'}
+ document.querySelectorAll('#co button').forEach((b,i)=>b.setAttribute('aria-pressed',i==k))};
+let recolor=()=>{};const pick=i=>{k=i;want=0;split=0;born=performance.now();auto=!still;recolor();text()};
+$('co').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};
+$('go').onclick=()=>{auto=false;want=want?0:1;text()};
+let ok=false;try{
+ const T=THREE,R=1.62,N=innerWidth<700?650:900,rd=new T.WebGLRenderer({canvas:$('c'),antialias:true,powerPreference:'high-performance'});rd.setPixelRatio(Math.min(devicePixelRatio,1.75));
+ const sc=new T.Scene(),cam=new T.PerspectiveCamera(42,1,.1,80),G=new T.Group();sc.add(G);sc.fog=new T.Fog(0x050403,9,24);
+ sc.add(new T.AmbientLight(0xffe9c0,.42));const L=new T.DirectionalLight(0xfff1d0,1.25);L.position.set(-4,5,6);sc.add(L);const L2=new T.DirectionalLight(0xff8a2a,.8);L2.position.set(6,-3,-3);sc.add(L2);const PL=new T.PointLight(0xffb53a,1.6,9);G.add(PL);
+ let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+ const mesh=new T.InstancedMesh(new T.BoxGeometry(1,1,1).translate(0,.5,0),new T.MeshPhongMaterial({shininess:70,specular:0x8a6a30}),N);mesh.frustumCulled=false;G.add(mesh);
+ const Y=new T.Vector3(0,1,0),fib=(i,n)=>{const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),a=i*2.399963;return new T.Vector3(Math.cos(a)*r,y,Math.sin(a)*r)};
+ const B=[...Array(N)].map((_,i)=>{const d=fib(i,N),q=new T.Quaternion().setFromUnitVectors(Y,d);return{d,q,w:.085+rnd()*.07,h:.07+rnd()**4*.85,far:d.clone().multiplyScalar(9+rnd()*7).add(new T.Vector3(rnd()-.5,rnd()-.5,rnd()-.5).multiplyScalar(9)),del:rnd()*1.5,rank:0,a:rnd()*6.283,rr:2.75+rnd()**1.6*2.5,yy:(rnd()-.5)*.34,sp:.1+rnd()*.12,q2:new T.Quaternion(rnd()-.5,rnd()-.5,rnd()-.5,rnd()-.5).normalize(),sd:rnd()}});
+ [...B].sort((a,b)=>a.sd-b.sd).forEach((b,i)=>b.rank=i);
+ const gold=[0xffc64a,0xffdf8e,0xd9921f,0xfff0c4].map(c=>new T.Color(c)),ice=[0x7fb7ff,0x4e6f9e,0xb9d6ff,0x33476a].map(c=>new T.Color(c));
+ let ng=0;recolor=()=>{const s=share(GR[k]);ng=s==null?0:Math.round(s*N);B.forEach(b=>{b.g=b.rank<ng;if(b.g)b.t=fib(b.rank,ng)})};recolor();
+ const core=new T.Mesh(new T.SphereGeometry(1,40,28),new T.MeshBasicMaterial({color:0x5c3606}));G.add(core);
+ const cv=document.createElement('canvas');cv.width=cv.height=256;const x=cv.getContext('2d'),gr=x.createRadialGradient(128,128,0,128,128,128);gr.addColorStop(0,'rgba(255,214,120,.95)');gr.addColorStop(.3,'rgba(255,170,50,.38)');gr.addColorStop(1,'rgba(255,140,20,0)');x.fillStyle=gr;x.fillRect(0,0,256,256);
+ const glow=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(cv),blending:T.AdditiveBlending,depthWrite:false,transparent:true,fog:false}));glow.renderOrder=-1;G.add(glow);
+ const sg=new T.BufferGeometry(),sp=[];for(let i=0;i<900;i++){const v=fib(i,900).multiplyScalar(14+rnd()*14);sp.push(v.x*(.8+rnd()*.4),v.y,v.z)}sg.setAttribute('position',new T.Float32BufferAttribute(sp,3));const stars=new T.Points(sg,new T.PointsMaterial({color:0xffe2a8,size:.05,transparent:true,opacity:.75,fog:false}));sc.add(stars);
+ const fit=()=>{const w=innerWidth,h=innerHeight,po=h>w;rd.setSize(w,h,false);cam.aspect=w/h;cam.position.set(0,.9,po?12.6:7.9);cam.lookAt(0,0,0);cam.setViewOffset(w,h,po?0:-w*.17,po?h*.055:h*.02,w,h);cam.updateProjectionMatrix()};fit();addEventListener('resize',fit);
+ let rx=.32,ry=0,vx=0,dn=null;$('c').onpointerdown=e=>{dn=[e.clientX,e.clientY];$('c').setPointerCapture(e.pointerId)};$('c').onpointermove=e=>{if(!dn)return;vx=(e.clientX-dn[0])*.006;ry+=vx;rx=Math.max(-.9,Math.min(1.1,rx+(e.clientY-dn[1])*.005));dn=[e.clientX,e.clientY]};$('c').onpointerup=$('c').onpointercancel=()=>dn=null;
+ const M=new T.Matrix4(),P=new T.Vector3(),P2=new T.Vector3(),Q=new T.Quaternion(),S=new T.Vector3(),C=new T.Color(),es=t=>t<=0?0:t>=1?1:t*t*(3-2*t);let last=born;
+ const draw=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;const age=still?99:(now-born)/1000;
+  if(auto&&age>4.1){auto=false;want=1;text()}
+  split+=Math.max(-dt/1.3,Math.min(dt/1.7,want-split));if(still)split=want;
+  if(!dn){vx*=.94;ry+=vx+dt*.16}G.rotation.set(rx,ry,.16);stars.rotation.y=ry*.12;
+  const se=es(split),un=GR[k].o==null,rg=R*Math.sqrt(Math.max(.02,ng/N));
+  B.forEach((b,i)=>{const p=1-(1-Math.max(0,Math.min(1,(age-b.del)/.9)))**3,e=es(split*1.7-b.sd*.7);
+   P.copy(b.far).lerp(P2.copy(b.d).multiplyScalar(R),p);Q.copy(b.q);let s=1;
+   if(b.g){P.lerp(P2.copy(b.t).multiplyScalar(rg),e);S.setFromUnitVectors?0:0;s=1-.25*e}
+   else if(e>0){const a=b.a+now*.0001*b.sp*8,bump=Math.sin(e*Math.PI)*1.6;P2.set(Math.cos(a)*b.rr,b.yy,Math.sin(a)*b.rr);P.lerp(P2,e).addScaledVector(b.d,bump);Q.slerp(b.q2,e);s=1-.35*e}
+   if(b.g&&e>0){Q.setFromUnitVectors(Y,P2.copy(P).normalize())}
+   S.set(b.w*s,b.h*s*(b.g?1-.45*e:1),b.w*s);M.compose(P,Q,S);mesh.setMatrixAt(i,M);C.copy(gold[i&3]);if(!b.g)C.lerp(ice[i&3],e);mesh.setColorAt(i,C)});
+  mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;
+  const gi=Math.min(1,Math.max(0,(age-.5)/1.4)),cr=(R*(1-se)+rg*se*(un?0:1))*.985*gi;core.scale.setScalar(Math.max(.001,cr));core.material.color.setRGB(.36+.64*se,.21+.5*se,.03+.15*se);
+  const gs=(5.6*(1-se)+(un?.01:Math.max(1.5,rg*4.2))*se)*gi*(1+.03*Math.sin(now*.003));glow.scale.set(gs,gs,1);PL.intensity=1.6+se*2.2;
+  rd.render(sc,cam)};
+ rd.setAnimationLoop(draw);ok=true}catch(e){console.warn(e)}
+if(!ok){document.body.classList.add('nogl');$('c').style.display='none'}
+if(still)want=1;text();window.__go=(s)=>{auto=false;born=-1e6;want=s;split=s;text()}}</script></body></html>
